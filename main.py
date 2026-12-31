@@ -11,4 +11,4 @@ async def on_ready():
 
     print(f'Logged in as {bot.user}')
 
-bot.run('MTU4ODEyNDE0ODgzMDMwNjM1NQ.GpFGMf.8-ArWYvs1arvi6WkRsW6ZUdBtBUkBjZj9Gwvg8')
+bot.run('MTU4ODEyNDE0ODgzMDMwNjM1NQ.GboNlO.9KEdEAeecFJBnYDZStaQ0ifJ3X4-8Vy-jTuyjU')
